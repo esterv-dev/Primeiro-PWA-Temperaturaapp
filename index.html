@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperaturas</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+
+<div class="dashboard">
+
+  <div class="header">
+    <h1> Sistema de Monitoramento</h1>
+    <p>Temperatura em tempo real</p>
+  </div>
+
+  <div class="grafico-card">
+    <canvas id="grafico"></canvas>
+  </div>
+
+  <div class="info">
+    <div class="card">
+      <h3>🔥<br> Máx</h3>
+      <span id="max">--</span>
+    </div>
+
+    <div class="card">
+      <h3>❄️<br> Mín</h3>
+      <span id="min">--</span>
+    </div>
+
+    <div class="card">
+      <h3>📊 <br>Média</h3>
+      <span id="media">--</span>
+    </div>
+  </div>
+
+  <div class="lista-card">
+    <ul id="lista"></ul>
+  </div>
+
+</div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>

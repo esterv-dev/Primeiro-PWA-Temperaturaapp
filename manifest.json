@@ -1,0 +1,20 @@
+{
+  "name": "Monitor de Temperatura",
+  "short_name": "TempApp",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0a0010",
+  "theme_color": "#ff4da6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
